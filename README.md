@@ -62,6 +62,7 @@ One guide per official French register: how many there are, by department, the f
 - [French Public Tenders Data: BOAMP Notices by Department](guides/french-public-tenders-boamp-data.md)
 - [New French Associations Data: JOAFE Notices by Department](guides/french-associations-registry-data.md)
 - [French Property Prices Data: DVF Sold Prices by City](guides/french-property-prices-dvf-data.md)
+- [French Company Liquidations Data: BODACC by Department](guides/french-company-liquidations-data.md)
 
 ## Free open datasets
 
