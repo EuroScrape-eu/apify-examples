@@ -51,7 +51,7 @@ Honest comparisons of the tools for a few common jobs, with prices and public su
 
 ## Data guides: French open data for B2B lists
 
-One guide per official French register: how many there are, by department, the free sources, and what the data does not contain. Figures dated and recounted weekly on euroscrape.com.
+One guide per official French register: how many there are, by department, the free sources, and what the data does not contain. Figures dated and recounted weekly on euroscrape.com. The same registers, read by profession (web agencies, renovation installers, construction suppliers, SaaS vendors, accountants and banks, public-procurement bidders, hospitality, property investors, food suppliers): [euroscrape.com/for/](https://euroscrape.com/for/).
 
 - [French Hotels Database: Classified Hotels & Campsites](guides/french-hotels-database-classified.md)
 - [French Schools Database: Every School, Collège and Lycée](guides/french-schools-database-directory.md)
@@ -71,6 +71,8 @@ Counts built from official registers, as CSV, each with a notebook (no personal 
 - [US startup raises by state (SEC Form D, 30 days)](https://huggingface.co/datasets/EuroScrape/us-startup-funding-by-state-2026-11) · [notebook](https://www.kaggle.com/code/euroscrape/where-us-startups-raised-money-this-month)
 - [US new business filings per month (New York, Colorado, Connecticut)](https://huggingface.co/datasets/EuroScrape/us-new-business-filings-monthly-2024-2026) · [notebook](https://www.kaggle.com/code/euroscrape/us-new-business-filings-month-by-month)
 - [US building permits in six cities by type (30 days)](https://huggingface.co/datasets/EuroScrape/us-building-permits-six-cities-2026-11)
+- [French housing building permits granted to companies, by department (Sitadel, May to October 2026)](https://huggingface.co/datasets/EuroScrape/france-building-permits-by-department-2026-11) · [Kaggle](https://www.kaggle.com/datasets/euroscrape/france-building-permits-by-department-2026-11)
+- [French company liquidations per 100 creations, by department (BODACC, 30 days and 12 months)](https://huggingface.co/datasets/EuroScrape/france-liquidation-rates-by-department-2026-11) · [Kaggle](https://www.kaggle.com/datasets/euroscrape/france-liquidation-rates-by-department-2026-11)
 - [French company signals by département and day (creations, insolvencies, contract awards)](https://huggingface.co/datasets/EuroScrape/france-company-signals-daily-2026-11) · [notebook](https://www.kaggle.com/code/euroscrape/french-companies-start-fail-and-win-contracts)
 
 <sub>Links to apify.com carry EuroScrape's Apify affiliate code: if you take a paid Apify plan, Apify may pay EuroScrape a commission, at no cost to you.</sub>
