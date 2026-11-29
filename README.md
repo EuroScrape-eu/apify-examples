@@ -49,6 +49,16 @@ Honest comparisons of the tools for a few common jobs, with prices and public su
 - [Best French Company Data API 2026 (SIRENE, NAF Code)](guides/best-french-company-data-api.md)
 - [Alternative à l'API Pappers : liste d'entreprises par code NAF](guides/alternative-api-pappers.md)
 
+## Data guides: French open data for B2B lists
+
+One guide per official French register: how many there are, by department, the free sources, and what the data does not contain. Figures dated and recounted weekly on euroscrape.com.
+
+- [French Hotels Database: Classified Hotels & Campsites](guides/french-hotels-database-classified.md)
+- [French Schools Database: Every School, Collège and Lycée](guides/french-schools-database-directory.md)
+- [RGE Contractors List: French Energy-Renovation Companies](guides/french-rge-contractors-list.md)
+- [French Hygiene Inspections Data: Restaurants and Food Shops](guides/french-restaurant-hygiene-inspections-data.md)
+- [French Organic Operators List: Farms, Processors, Shops](guides/french-organic-operators-list.md)
+
 ## Free open datasets
 
 Counts built from official registers, as CSV, each with a notebook (no personal data). All of them: [Hugging Face collection](https://huggingface.co/collections/EuroScrape/company-and-market-signals-europe-and-us-6afc8ee1691da3dc0d5f00b0) · [Kaggle](https://www.kaggle.com/euroscrape/datasets).
