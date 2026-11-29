@@ -58,6 +58,9 @@ One guide per official French register: how many there are, by department, the f
 - [RGE Contractors List: French Energy-Renovation Companies](guides/french-rge-contractors-list.md)
 - [French Hygiene Inspections Data: Restaurants and Food Shops](guides/french-restaurant-hygiene-inspections-data.md)
 - [French Organic Operators List: Farms, Processors, Shops](guides/french-organic-operators-list.md)
+- [French Energy Ratings Data: DPE by Department, F and G](guides/french-energy-ratings-dpe-data.md)
+- [French Public Tenders Data: BOAMP Notices by Department](guides/french-public-tenders-boamp-data.md)
+- [New French Associations Data: JOAFE Notices by Department](guides/french-associations-registry-data.md)
 
 ## Free open datasets
 
