@@ -74,6 +74,7 @@ Recounted every Monday from the official registers and the public DNS, with the 
 - [New US companies without a website, week by week](https://euroscrape.com/data/us-new-companies-without-website) (New York, Colorado, Connecticut)
 - [New French companies without a website, week by week](https://euroscrape.com/data/france-new-companies-without-website) (BODACC, share by activity)
 - [Three countries side by side, and what the share means](https://euroscrape.com/articles/28-new-companies-without-website-weekly)
+- The series as a CSV: [Kaggle](https://www.kaggle.com/datasets/euroscrape/new-companies-without-website-weekly) · [Hugging Face](https://huggingface.co/datasets/EuroScrape/new-companies-without-website-weekly)
 
 ## Free open datasets
 
