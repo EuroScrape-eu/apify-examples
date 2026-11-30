@@ -30,7 +30,7 @@ We read the first 60 Google Maps results for five trades in 20 French and 10 UK 
 | Restaurants | 13 % (157 of 1,182) | 2.5 % (15 of 600) |
 | **All five** | **23 % (1,348 of 5,816)** | **10 % (286 of 2,829)** |
 
-About half of them are not invisible online: 700 of the 1,348 French ones and 130 of the 286 British ones have a Facebook, Instagram or booking-platform page but no site of their own. So the best niches to prospect are hair and beauty salons; in the UK, trades like electricians and restaurants are already mostly online. City by city: [free table](/tools/businesses-without-website).
+About half of them are not invisible online: 700 of the 1,348 French ones and 130 of the 286 British ones have a Facebook, Instagram or booking-platform page but no site of their own. So the best niches to prospect are hair and beauty salons; in the UK, trades like electricians and restaurants are already mostly online. City by city: [free table](https://euroscrape.com/tools/businesses-without-website).
 
 ## Why the double-check matters
 
@@ -39,8 +39,8 @@ A Google Maps listing with an empty website field does not always mean the busin
 ## Doing it for free
 
 - **By hand:** search a trade and a town on Google Maps and open each listing; no "Website" button means no site on the listing. It takes about a minute per business and misses the sites that were never added to the listing.
-- **Free figures by city:** our [free table](/tools/businesses-without-website) shows how many businesses have no website, trade by trade, in 20 French and 10 UK cities (no names).
-- **New companies, free:** the [new French companies without a website](/tools/new-french-companies-without-website) tool checks the domain names of this week's registrations in a département, in the browser. The [No-Website Leads](https://apify.com/euroscrape/no-website-leads) Actor does it every week for France, the UK and six US states.
+- **Free figures by city:** our [free table](https://euroscrape.com/tools/businesses-without-website) shows how many businesses have no website, trade by trade, in 20 French and 10 UK cities (no names).
+- **New companies, free:** the [new French companies without a website](https://euroscrape.com/tools/new-french-companies-without-website) tool checks the domain names of this week's registrations in a département, in the browser. The [No-Website Leads](https://apify.com/euroscrape/no-website-leads) Actor does it every week for France, the UK and six US states.
 - **Free credit:** a free Apify account includes $5 of usage every month. At $0.003 per lead plus $0.003 per run, that pays for about 1,600 no-website leads a month with EuroScrape's tool, or about 500 with XMiso's at $0.0099.
 
 ## How to choose
@@ -54,6 +54,6 @@ A Google Maps listing with an empty website field does not always mean the busin
 
 If you need a tool with hundreds of public runs behind it, start with XMiso or Code Node Tools. EuroScrape's version has 57 public runs in 30 days: all succeeded, a small sample.
 
-More: [list of businesses without a website](/guides/businesses-without-website-list) and [new businesses without a website](/guides/new-businesses-without-website). Free: [how many businesses have no website, city by city](/tools/businesses-without-website) (10 UK and 20 French cities, 5 trades, November 2026).
+More: [list of businesses without a website](https://euroscrape.com/guides/businesses-without-website-list) and [new businesses without a website](https://euroscrape.com/guides/new-businesses-without-website). Free: [how many businesses have no website, city by city](https://euroscrape.com/tools/businesses-without-website) (10 UK and 20 French cities, 5 trades, November 2026).
 
 *Method: prices and run statistics read from the Apify Store API on 16 November 2026 (user ratings on 10 November); survey with EuroScrape's own tool, output of all listings, 15–16 November 2026. EuroScrape publishes one of the tools compared; it is not ranked first.*

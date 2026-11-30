@@ -43,15 +43,15 @@ The departments with the most liquidations over the 30 days:
 | Essonne (91) | 178 | 22 | 1,237 | 14.4 |
 | Rhône (69) | 173 | 29 | 1,938 | 8.9 |
 
-Relative to creations, the ratio is highest in the Vosges (22.8), the Tarn (18.7), the Gironde (17.8), the Puy-de-Dôme (17.0) and lowest in the Val-d'Oise (5.5), the Pyrénées-Atlantiques (5.3), the Alpes-Maritimes (4.1). The Bas-Rhin, Haut-Rhin and Moselle publish far fewer notices under their local legal regime: treat those three departments as incomplete. Every department, with its month-by-month series, is on the [French pages by department](/fr/liquidations/) and, in English, on the [data page](/data/france-liquidations-by-department), recounted every day.
+Relative to creations, the ratio is highest in the Vosges (22.8), the Tarn (18.7), the Gironde (17.8), the Puy-de-Dôme (17.0) and lowest in the Val-d'Oise (5.5), the Pyrénées-Atlantiques (5.3), the Alpes-Maritimes (4.1). The Bas-Rhin, Haut-Rhin and Moselle publish far fewer notices under their local legal regime: treat those three departments as incomplete. Every department, with its month-by-month series, is on the [French pages by department](https://euroscrape.com/fr/liquidations/) and, in English, on the [data page](https://euroscrape.com/data/france-liquidations-by-department), recounted every day.
 
 ## Three ways to get the judgments
 
 **1. The official open data, free.** The DILA publishes the BODACC on [bodacc-datadila.opendatasoft.com](https://bodacc-datadila.opendatasoft.com/explore/dataset/annonces-commerciales/) and [data.gouv.fr](https://www.data.gouv.fr/) under the Licence Ouverte 2.0, with an API and exports: one record per notice with the family of notice (creation, collective proceedings, sale, modification, deregistration, accounts), the type of judgment, the company name and registration number (SIREN), the town, the department, the court and the publication date. Good when you can page through an API (100 records per page) and parse the judgment text yourself.
 
-**2. This week's judgments, in the browser, free.** The [French insolvencies this week](/tools/french-insolvencies-this-week) tool lists the liquidations, receiverships and safeguards opened in a department over 7 to 30 days, with a CSV; sole traders are not named. In French: [liquidations de la semaine](/fr/outils/liquidations-semaine). To check a list you already have, the [bulk SIREN check](/tools/bulk-siren-check) reads the register and the BODACC for up to 100 companies.
+**2. This week's judgments, in the browser, free.** The [French insolvencies this week](https://euroscrape.com/tools/french-insolvencies-this-week) tool lists the liquidations, receiverships and safeguards opened in a department over 7 to 30 days, with a CSV; sole traders are not named. In French: [liquidations de la semaine](https://euroscrape.com/fr/outils/liquidations-semaine). To check a list you already have, the [bulk SIREN check](https://euroscrape.com/tools/bulk-siren-check) reads the register and the BODACC for up to 100 companies.
 
-**3. Filtered export and monitoring, no code.** The [BODACC Scraper](https://apify.com/euroscrape/bodacc-scraper?fpr=53ztcw) Actor on Apify returns one clean row per notice, filtered by family, department, keyword and dates: company, SIREN, town, court, type of judgment, date, link to the notice. Give the run a `monitorName` and schedule it: the next runs return only the notices published since the previous run. To watch your own customers or suppliers rather than a whole department, the [French Companies Scraper](https://apify.com/euroscrape/france-companies?fpr=53ztcw) takes a list of SIREN numbers and flags every company under proceedings (`proceedingsFilter: "only"` keeps them, `"exclude"` removes them from a lead list); the step-by-step is in [Get alerted when a French supplier goes into liquidation](/guides/french-supplier-insolvency-alerts).
+**3. Filtered export and monitoring, no code.** The [BODACC Scraper](https://apify.com/euroscrape/bodacc-scraper?fpr=53ztcw) Actor on Apify returns one clean row per notice, filtered by family, department, keyword and dates: company, SIREN, town, court, type of judgment, date, link to the notice. Give the run a `monitorName` and schedule it: the next runs return only the notices published since the previous run. To watch your own customers or suppliers rather than a whole department, the [French Companies Scraper](https://apify.com/euroscrape/france-companies?fpr=53ztcw) takes a list of SIREN numbers and flags every company under proceedings (`proceedingsFilter: "only"` keeps them, `"exclude"` removes them from a lead list); the step-by-step is in [Get alerted when a French supplier goes into liquidation](https://euroscrape.com/guides/french-supplier-insolvency-alerts).
 
 ## Example exports and what they cost
 
@@ -62,12 +62,12 @@ Relative to creations, the ratio is highest in the Vosges (22.8), the Tarn (18.7
 | Every liquidation judgment in France, 30 days | 4,716 | about $14.15 |
 | 1,000 of your suppliers checked every week (French Companies Scraper) | 1,000 companies | about $4 per run |
 
-Prices: $0.003 per notice and $0.003 per run start for the BODACC Scraper, the first 10 notices of every run free; $4 per 1,000 companies for the French Companies Scraper. No subscription. The counts by department are free on the [department pages](/fr/liquidations/).
+Prices: $0.003 per notice and $0.003 per run start for the BODACC Scraper, the first 10 notices of every run free; $4 per 1,000 companies for the French Companies Scraper. No subscription. The counts by department are free on the [department pages](https://euroscrape.com/fr/liquidations/).
 
 ## Who does what with it
 
 - **Credit insurers, factors and trade-credit teams** watch their portfolio: a receivership judgment is the signal to stop shipments on credit or to file a claim within the legal deadline.
-- **Suppliers and wholesalers** check a new customer before opening an account, and their existing customers every week ([accountants, banks and insurers](/for/accountants-banks-insurers) do the same for their clients).
+- **Suppliers and wholesalers** check a new customer before opening an account, and their existing customers every week ([accountants, banks and insurers](https://euroscrape.com/for/accountants-banks-insurers) do the same for their clients).
 - **Buyers of liquidation assets** (machines, vehicles, stock) follow the judgments of their sector and region; the notice names the court and the appointed liquidator.
 - **Restructuring consultants and lawyers** read the receiverships of their region as they are published.
 - **Researchers and journalists** compare departments and months from the free aggregates, and the ratio of liquidations to creations.
@@ -75,7 +75,7 @@ Prices: $0.003 per notice and $0.003 per run start for the BODACC Scraper, the f
 ## What the gazette does not contain
 
 - **The cause and the amounts.** A notice states the judgment, the court, the company and the appointed professionals; not the debts, the creditors or the headcount.
-- **The outcome.** The closing of the proceedings is a later notice, often months or years later; meanwhile the company still shows as "active" in the SIRENE register ([why most French companies in liquidation still look active](/guides/french-company-insolvency-check)).
+- **The outcome.** The closing of the proceedings is a later notice, often months or years later; meanwhile the company still shows as "active" in the SIRENE register ([why most French companies in liquidation still look active](https://euroscrape.com/guides/french-company-insolvency-check)).
 - **Alsace and Moselle in full.** Under the local regime, the Bas-Rhin, Haut-Rhin and Moselle publish far fewer notices.
 - **People.** Sole traders are published under their own name: the free tool masks them, and the Actors return the notice as published, for the legitimate purpose of checking a business partner.
 
@@ -96,6 +96,6 @@ Yes. Give the French Companies Scraper your list of SIREN numbers and a monitor 
 **Is it legal to use these notices?**
 The BODACC is published precisely so that business partners can know about these judgments; it is open data under the Licence Ouverte 2.0. Mention the source when you republish it, and use notices about sole traders only to check a business relationship.
 
-*Data source: BODACC, Bulletin officiel des annonces civiles et commerciales (DILA), open data, Licence Ouverte 2.0; figures counted on 29 November 2026 for notices published from 31 October 2026 to 29 November 2026, monthly series for November 2025 to October 2026. Not affiliated with the DILA or any court. A French overview by department is at [/fr/liquidations/](/fr/liquidations/).*
+*Data source: BODACC, Bulletin officiel des annonces civiles et commerciales (DILA), open data, Licence Ouverte 2.0; figures counted on 29 November 2026 for notices published from 31 October 2026 to 29 November 2026, monthly series for November 2025 to October 2026. Not affiliated with the DILA or any court. A French overview by department is at [/fr/liquidations/](https://euroscrape.com/fr/liquidations/).*
 
 <sub>Links to apify.com carry EuroScrape's Apify affiliate code: if you take a paid Apify plan, Apify may pay EuroScrape a commission, at no cost to you.</sub>
