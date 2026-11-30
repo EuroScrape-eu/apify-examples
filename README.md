@@ -48,6 +48,8 @@ Honest comparisons of the tools for a few common jobs, with prices and public su
 - [Best Tool to Find Local Businesses Without a Website (2026)](guides/best-tool-businesses-without-website.md)
 - [Best French Company Data API 2026 (SIRENE, NAF Code)](guides/best-french-company-data-api.md)
 - [Alternative à l'API Pappers : liste d'entreprises par code NAF](guides/alternative-api-pappers.md)
+- [New Businesses Without a Website: the First Web-Design Lead](guides/new-businesses-without-website.md) (measured: about 1,100 new French companies a week with no domain name)
+
 
 ## Data guides: French open data for B2B lists
 
@@ -73,6 +75,8 @@ Counts built from official registers, as CSV, each with a notebook (no personal 
 - [US building permits in six cities by type (30 days)](https://huggingface.co/datasets/EuroScrape/us-building-permits-six-cities-2026-11)
 - [French housing building permits granted to companies, by department (Sitadel, May to October 2026)](https://huggingface.co/datasets/EuroScrape/france-building-permits-by-department-2026-11) · [Kaggle](https://www.kaggle.com/datasets/euroscrape/france-building-permits-by-department-2026-11)
 - [French company liquidations per 100 creations, by department (BODACC, 30 days and 12 months)](https://huggingface.co/datasets/EuroScrape/france-liquidation-rates-by-department-2026-11) · [Kaggle](https://www.kaggle.com/datasets/euroscrape/france-liquidation-rates-by-department-2026-11)
+
+Notebooks on Kaggle for the French registers by department (each computes its figures from the published file): [schools](https://www.kaggle.com/code/euroscrape/french-schools-by-department-official-directory) · [classified hotels and campsites](https://www.kaggle.com/code/euroscrape/classified-hotels-and-campsites-in-france) · [RGE contractors](https://www.kaggle.com/code/euroscrape/rge-renovation-contractors-by-french-department) · [food hygiene inspections](https://www.kaggle.com/code/euroscrape/food-hygiene-inspections-by-french-department) · [energy ratings (DPE)](https://www.kaggle.com/code/euroscrape/energy-ratings-of-french-homes-by-department) · [public tenders](https://www.kaggle.com/code/euroscrape/french-public-tenders-by-department-30-days) · [new associations](https://www.kaggle.com/code/euroscrape/new-french-associations-by-department) · [organic operators](https://www.kaggle.com/code/euroscrape/organic-operators-by-french-department) · [housing permits](https://www.kaggle.com/code/euroscrape/housing-permits-to-companies-by-department).
 - [French company signals by département and day (creations, insolvencies, contract awards)](https://huggingface.co/datasets/EuroScrape/france-company-signals-daily-2026-11) · [notebook](https://www.kaggle.com/code/euroscrape/french-companies-start-fail-and-win-contracts)
 
 <sub>Links to apify.com carry EuroScrape's Apify affiliate code: if you take a paid Apify plan, Apify may pay EuroScrape a commission, at no cost to you.</sub>
