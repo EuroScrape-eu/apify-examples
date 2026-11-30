@@ -72,6 +72,12 @@ So about **1,103 new French companies a week** register without a domain name at
 The same check on the companies filed in New York, Colorado and Connecticut over the last 7 days (state open data, holdings, property companies and condo associations set aside): 61.2% in New York (245 of 400), 53.0% in Colorado (212 of 400) and 49.5% in Connecticut (198 of 400) had no .com or .net domain at their name. That is about **3,190 new companies a week** in these 3 states alone. Recounted every Monday: [week by week](https://euroscrape.com/data/us-new-companies-without-website).
 <!-- etude-us:fin -->
 
+<!-- etude-uk:debut -->
+## How many, this week: United Kingdom, measured on 30 November 2026
+
+The same check on the 14,718 active companies incorporated at Companies House from 23 November 2026 to 29 November 2026 (516 checked from a random sample of 600, holding, property and dormant companies set aside by SIC code): 46.9% had no .co.uk, .com or .uk domain at their name, about **5,936 new UK companies a week**. Recounted every Monday: [week by week](https://euroscrape.com/data/uk-new-companies-without-website).
+<!-- etude-uk:fin -->
+
 ## How to use it in three steps
 
 1. **Choose countries and a period**: for example the US state of New York, registered in the last 7 days. Texas and Oregon publish with a delay of a few days, so go back three weeks or more.
