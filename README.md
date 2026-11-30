@@ -49,6 +49,7 @@ Honest comparisons of the tools for a few common jobs, with prices and public su
 - [Best French Company Data API 2026 (SIRENE, NAF Code)](guides/best-french-company-data-api.md)
 - [Alternative à l'API Pappers : liste d'entreprises par code NAF](guides/alternative-api-pappers.md)
 - [New Businesses Without a Website: the First Web-Design Lead](guides/new-businesses-without-website.md) (measured every Monday: about 5,900 new UK companies, 3,200 in New York, Colorado and Connecticut and 1,100 in France register each week with no domain name at their name)
+- [A Google Sheet of New Businesses Without a Website, Every Monday](guides/google-sheets-new-businesses-without-website.md) (Apps Script, opening line per company)
 
 
 ## Data guides: French open data for B2B lists

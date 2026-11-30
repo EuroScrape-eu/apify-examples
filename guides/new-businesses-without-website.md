@@ -106,6 +106,6 @@ Pay per result, no subscription: $0.003 per run, $0.005 per no-website lead, $0.
 
 [Open No-Website Leads on Apify](https://apify.com/euroscrape/no-website-leads)
 
-See also: [new US company filings by state](secretary-of-state-new-business-filings.md).
+See also: [new US company filings by state](secretary-of-state-new-business-filings.md). Every Monday in a spreadsheet, with an opening line for each company: [Google Sheets script for new businesses without a website](google-sheets-new-businesses-without-website.md).
 
 Comparison: [best tool to find businesses without a website](https://euroscrape.com/guides/best-tool-businesses-without-website). For established local businesses: [how many have no website, city by city](https://euroscrape.com/tools/businesses-without-website), free.
