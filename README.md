@@ -48,7 +48,7 @@ Honest comparisons of the tools for a few common jobs, with prices and public su
 - [Best Tool to Find Local Businesses Without a Website (2026)](guides/best-tool-businesses-without-website.md)
 - [Best French Company Data API 2026 (SIRENE, NAF Code)](guides/best-french-company-data-api.md)
 - [Alternative à l'API Pappers : liste d'entreprises par code NAF](guides/alternative-api-pappers.md)
-- [New Businesses Without a Website: the First Web-Design Lead](guides/new-businesses-without-website.md) (measured: about 1,100 new French companies a week with no domain name)
+- [New Businesses Without a Website: the First Web-Design Lead](guides/new-businesses-without-website.md) (measured every Monday: about 5,900 new UK companies, 3,200 in New York, Colorado and Connecticut and 1,100 in France register each week with no domain name at their name)
 
 
 ## Data guides: French open data for B2B lists
@@ -65,6 +65,15 @@ One guide per official French register: how many there are, by department, the f
 - [New French Associations Data: JOAFE Notices by Department](guides/french-associations-registry-data.md)
 - [French Property Prices Data: DVF Sold Prices by City](guides/french-property-prices-dvf-data.md)
 - [French Company Liquidations Data: BODACC by Department](guides/french-company-liquidations-data.md)
+
+## Weekly counts: new companies without a website
+
+Recounted every Monday from the official registers and the public DNS, with the rules of the No-Website Leads Actor (holding and property companies set aside, no company name kept), each with a JSON copy:
+
+- [New UK companies without a website, week by week](https://euroscrape.com/data/uk-new-companies-without-website) (Companies House, share by SIC activity)
+- [New US companies without a website, week by week](https://euroscrape.com/data/us-new-companies-without-website) (New York, Colorado, Connecticut)
+- [New French companies without a website, week by week](https://euroscrape.com/data/france-new-companies-without-website) (BODACC, share by activity)
+- [Three countries side by side, and what the share means](https://euroscrape.com/articles/28-new-companies-without-website-weekly)
 
 ## Free open datasets
 
