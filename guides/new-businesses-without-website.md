@@ -22,7 +22,7 @@ Each lead links to its official record. Only companies are covered: no sole trad
 
 The registers are public and free. Companies House has a search page and a free API, and the French annuaire-entreprises.data.gouv.fr lets you look up any company. You can browse them by hand, but you would need to check each name for a website yourself, one by one. Lists from Google Maps tools are free or cheap, but they show established businesses. The actor does the domain check for you and filters by trade and place (restaurants in Manchester, contractors in Denver).
 
-To see it on this week's French registrations before spending anything, the free [new French companies without a website](/tools/new-french-companies-without-website) tool checks the domain names of up to 150 new companies of a département in your browser (in French: [nouvelles sociétés sans site](/fr/outils/nouvelles-entreprises-sans-site)). On 30 November 2026, for the Rhône over the last 7 days, 36 of the 83 new companies it checked had no domain name at their name.
+To see it on this week's French registrations before spending anything, the free [new French companies without a website](https://euroscrape.com/tools/new-french-companies-without-website) tool checks the domain names of up to 150 new companies of a département in your browser (in French: [nouvelles sociétés sans site](https://euroscrape.com/fr/outils/nouvelles-entreprises-sans-site)). On 30 November 2026, for the Rhône over the last 7 days, 36 of the 83 new companies it checked had no domain name at their name. For the United States, the free [new US companies this week](https://euroscrape.com/tools/us-new-companies-this-week) tool checks the .com and .net names of the 150 most recent filings of New York, Colorado, Connecticut, Texas or Oregon: the same day, 83 of 150 in New York and 73 of 150 in Colorado had none.
 
 ## A real example
 
@@ -46,11 +46,12 @@ From a sample run on 4 October 2026: TAP WAGON LTD, a UK private limited company
 }
 ```
 
-In that run (160 companies registered between 28 September and 2 October 2026, holding and property companies set aside), 90 had no domain at their name and 28 had a domain with no site on it. Counts change with every run. More in the [full sample output](/examples/no-website-leads).
+In that run (160 companies registered between 28 September and 2 October 2026, holding and property companies set aside), 90 had no domain at their name and 28 had a domain with no site on it. Counts change with every run. More in the [full sample output](https://euroscrape.com/examples/no-website-leads).
 
+<!-- etude:debut -->
 ## How many, this week: France, measured on 30 November 2026
 
-We ran the same check as the Actor on the companies registered in France over the last 7 days (2026-11-23 to 30 November 2026, BODACC open data):
+We ran the same check as the Actor on the companies registered in France over the last 7 days (2026-11-23 to 2026-11-30, BODACC open data):
 
 | Step | Count |
 |---|---|
@@ -62,7 +63,14 @@ We ran the same check as the Actor on the companies registered in France over th
 | Random sample checked in the DNS | 1,500 |
 | **No domain name at their name** | **698 (46.5 %)** |
 
-So about **1,103 new French companies a week** register without a domain name at their name. The share is a floor: an active domain at the same name often belongs to an older namesake, which only reading the page tells apart (the Actor does, the quick check does not). By activity, from the words of the declared purpose: restaurants and food 49.7 % without a domain (79 of 159), construction trades 47.1 % (124 of 263), retail and trade 45.0 %, consulting 32.8 %, IT 29.7 %. Method: domains .fr and .com built from the company name, joined or hyphenated, checked through public DNS over HTTPS; script `etude_nouvelles_sans_site.py`, no company name kept in the results.
+So about **1,103 new French companies a week** register without a domain name at their name. An active domain at the same name may belong to an older namesake, which only reading the page tells apart (the Actor does, the quick check does not), and a company may run its site under another name: the count is an estimate. By activity, from the words of the declared purpose, the share without a domain: restaurants and food 49.7 % (79 of 159), construction trades 47.1 % (124 of 263), retail and trade 45.0 % (130 of 289), consulting 32.8 % (96 of 293), IT 29.7 % (30 of 101). Method: domains .fr and .com built from the company name, joined or hyphenated, checked through public DNS over HTTPS; script `etude_nouvelles_sans_site.py`, no company name kept in the results. Recounted every Monday: [week by week](https://euroscrape.com/data/france-new-companies-without-website).
+<!-- etude:fin -->
+
+<!-- etude-us:debut -->
+## How many, this week: United States, measured on November 30, 2026
+
+The same check on the companies filed in New York, Colorado and Connecticut over the last 7 days (state open data, holdings, property companies and condo associations set aside): 61.2% in New York (245 of 400), 53.0% in Colorado (212 of 400) and 49.5% in Connecticut (198 of 400) had no .com or .net domain at their name. That is about **3,190 new companies a week** in these 3 states alone. Recounted every Monday: [week by week](https://euroscrape.com/data/us-new-companies-without-website).
+<!-- etude-us:fin -->
 
 ## How to use it in three steps
 
@@ -74,7 +82,7 @@ So about **1,103 new French companies a week** register without a domain name at
 { "countries": ["US"], "usStates": ["NY"], "registeredInLastDays": 7, "maxItems": 100 }
 ```
 
-For established local businesses rather than new companies, see our guide to [businesses without a website from Google Maps](/guides/businesses-without-website-list). AI agents can call it through the [Apify MCP server](/guides/euroscrape-mcp-claude-chatgpt-cursor).
+For established local businesses rather than new companies, see our guide to [businesses without a website from Google Maps](https://euroscrape.com/guides/businesses-without-website-list). AI agents can call it through the [Apify MCP server](https://euroscrape.com/guides/euroscrape-mcp-claude-chatgpt-cursor).
 
 ## Pricing
 
@@ -94,4 +102,4 @@ Pay per result, no subscription: $0.003 per run, $0.005 per no-website lead, $0.
 
 See also: [new US company filings by state](secretary-of-state-new-business-filings.md).
 
-Comparison: [best tool to find businesses without a website](/guides/best-tool-businesses-without-website). For established local businesses: [how many have no website, city by city](/tools/businesses-without-website), free.
+Comparison: [best tool to find businesses without a website](https://euroscrape.com/guides/best-tool-businesses-without-website). For established local businesses: [how many have no website, city by city](https://euroscrape.com/tools/businesses-without-website), free.
