@@ -35,26 +35,32 @@ var COLUMNS = ['registeredOn', 'name', 'country', 'city', 'postcode', 'activity'
 var SHEET_NAME = 'No website yet';
 
 function importNoWebsiteLeads() {
-  var token = PropertiesService.getScriptProperties().getProperty('APIFY_TOKEN');
+  var props = PropertiesService.getScriptProperties();
+  var token = props.getProperty('APIFY_TOKEN');
   if (!token) {
     throw new Error('Add your Apify token in Project Settings > Script properties, as APIFY_TOKEN.');
   }
-  var url = 'https://api.apify.com/v2/acts/' + ACTOR + '/run-sync-get-dataset-items';
-  var response = UrlFetchApp.fetch(url, {
-    method: 'post',
-    contentType: 'application/json',
-    headers: { Authorization: 'Bearer ' + token },
-    payload: JSON.stringify(INPUT),
-    muteHttpExceptions: true
-  });
-  var code = response.getResponseCode();
-  if (code < 200 || code >= 300) {
-    throw new Error('Apify answered ' + code + ': ' + response.getContentText().slice(0, 300));
+  // A weekly run can take a few minutes: start it, then wait in steps of 50 seconds.
+  // If it is still working after 4 minutes, its id is kept and the next execution collects it.
+  var runId = props.getProperty('PENDING_RUN');
+  var run = runId ? apify('get', 'actor-runs/' + runId + '?waitForFinish=50', null, token)
+                  : apify('post', 'acts/' + ACTOR + '/runs?waitForFinish=50', INPUT, token);
+  var started = Date.now();
+  while ((run.status === 'READY' || run.status === 'RUNNING') && Date.now() - started < 4 * 60 * 1000) {
+    run = apify('get', 'actor-runs/' + run.id + '?waitForFinish=50', null, token);
+  }
+  if (run.status === 'READY' || run.status === 'RUNNING') {
+    props.setProperty('PENDING_RUN', run.id);
+    Logger.log('Still working: run the script again in a few minutes to collect it.');
+    return;
+  }
+  props.deleteProperty('PENDING_RUN');
+  if (run.status !== 'SUCCEEDED') {
+    throw new Error('The run ended with status ' + run.status + '.');
   }
   // One row per company without a website; the summary row of the run is left out.
-  var leads = JSON.parse(response.getContentText()).filter(function (item) {
-    return item.type === 'lead';
-  });
+  var leads = apify('get', 'datasets/' + run.defaultDatasetId + '/items?clean=true', null, token)
+    .filter(function (item) { return item.type === 'lead'; });
 
   var book = SpreadsheetApp.getActiveSpreadsheet();
   var sheet = book.getSheetByName(SHEET_NAME) || book.insertSheet(SHEET_NAME);
@@ -82,6 +88,22 @@ function importNoWebsiteLeads() {
   Logger.log(rows.length + ' new companies without a website added.');
 }
 
+// One call to the Apify API; the token travels in a header, never in the address.
+function apify(method, path, payload, token) {
+  var options = { method: method, headers: { Authorization: 'Bearer ' + token }, muteHttpExceptions: true };
+  if (payload) {
+    options.contentType = 'application/json';
+    options.payload = JSON.stringify(payload);
+  }
+  var response = UrlFetchApp.fetch('https://api.apify.com/v2/' + path, options);
+  var code = response.getResponseCode();
+  if (code < 200 || code >= 300) {
+    throw new Error('Apify answered ' + code + ': ' + response.getContentText().slice(0, 300));
+  }
+  var body = JSON.parse(response.getContentText());
+  return body.data !== undefined ? body.data : body;
+}
+
 // Text coming from a register is written as text, never as a formula.
 function cell(value) {
   if (value === null || value === undefined) return '';
@@ -96,11 +118,11 @@ In the Apps Script editor, open **Project Settings** (the gear), scroll to **Scr
 
 ## Step 3: run it once
 
-Back in the editor, choose `importNoWebsiteLeads` and click **Run**. Google asks you to authorise the script to edit this spreadsheet and to call an external service: that service is `api.apify.com`. A tab named "No website yet" appears with one row per company.
+Back in the editor, choose `importNoWebsiteLeads` and click **Run**. Google asks you to authorise the script to edit this spreadsheet and to call an external service: that service is `api.apify.com`. A tab named "No website yet" appears with one row per company. On 30 November 2026, the first input above (Manchester, 3 companies for the test) took 5 seconds and returned three companies registered from 23 to 25 November with no website.
 
 ## Step 4: run it every Monday
 
-Open **Triggers** (the clock), click **Add Trigger**, choose `importNoWebsiteLeads`, **Time-driven**, **Week timer**, **Every Monday**, and an hour in the morning.
+Open **Triggers** (the clock), click **Add Trigger**, choose `importNoWebsiteLeads`, **Time-driven**, **Week timer**, **Every Monday**, and an hour in the morning. Add a second trigger the same way one hour later: if a big run was still working, it collects it.
 
 Because the input has a `monitorName`, the Actor remembers what it has already delivered under that name: each Monday returns only companies it has not returned before. You pay $0.005 per company without a website, plus $0.003 per run; companies that already have a site, and holding or property companies, cost nothing.
 
